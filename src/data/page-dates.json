@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/about/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -53,7 +53,7 @@
  },
  "/breweries/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/breweries/beale-street-brewing/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -185,7 +185,7 @@
  },
  "/breweries/ghost-river/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/breweries/ghost-river/1887-ipa/": {
   "published": "2026-11-26T00:31:12-06:00",
@@ -553,7 +553,7 @@
  },
  "/breweries/wiseacre/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/breweries/wiseacre/adjective-animal/": {
   "published": "2026-11-26T00:25:49-06:00",
@@ -576,8 +576,8 @@
   "modified": "2026-11-27T14:32:01-06:00"
  },
  "/breweries/wiseacre/dodds-draught-stout/": {
-  "published": "2026-12-11T02:30:51.081Z",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "published": "2026-12-10T20:31:16-06:00",
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/breweries/wiseacre/dunkel-puppy/": {
   "published": "2026-11-27T14:32:01-06:00",
@@ -665,23 +665,23 @@
  },
  "/guides/": {
   "published": "2026-11-26T00:02:55-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/guides/beer-styles/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/guides/breweries-near-beale-street/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/guides/breweries-near-fedexforum/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/guides/downtown-brewery-crawl/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/guides/where-to-buy-memphis-beer/": {
   "published": "2026-11-26T10:37:09-06:00",
@@ -693,7 +693,7 @@
  },
  "/map/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/merch/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -701,11 +701,11 @@
  },
  "/missions/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/neighborhoods/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/neighborhoods/broad-avenue/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -729,7 +729,7 @@
  },
  "/neighborhoods/downtown/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/neighborhoods/edge-district/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -761,7 +761,7 @@
  },
  "/news/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/news/2026-11-26-weekly-roundup/": {
   "published": "2026-11-26T20:31:37-06:00",
@@ -772,8 +772,8 @@
   "modified": "2026-12-03T20:30:16-06:00"
  },
  "/news/2026-12-10-weekly-roundup/": {
-  "published": "2026-12-11T02:30:51.081Z",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "published": "2026-12-10T20:31:16-06:00",
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/news/2026-memphis-beer-year-so-far/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -785,7 +785,7 @@
  },
  "/status/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-11T02:30:51.081Z"
+  "modified": "2026-12-10T20:31:16-06:00"
  },
  "/stories/": {
   "published": "2026-11-27T11:23:29-06:00",
