@@ -1,7 +1,7 @@
 ---
 name: Wiseacre Brewing Co.
 status: open
-verified: May 2026
+verified: December 2026
 neighborhood: broad-avenue
 alsoIn: [downtown]
 locations:
@@ -23,11 +23,13 @@ sources:
     url: https://www.brewingindustryguide.com/case-study-wiseacre
   - title: Memphis Flyer — Memphis beer guide (May 2026)
     url: https://www.memphisflyer.com/?p=25166703
+  - title: Memphis Beer Blog — Wiseacre launches Dodd's Draught Stout (Dec. 7, 2026)
+    url: https://memphisbeerblog.com/2026/12/07/wiseacre-draws-on-familys-irish-heritage-to-launch-new-beer-brand-dodds-draught-stout/
 ---
 
 Wiseacre is the brewery most people outside Memphis already know. Brothers Kellan and Davin Bartosch opened the doors in 2013 with just two beers: Ananda, an IPA, and Tiny Bomb, an American pilsner. About a year later, Tiny Bomb won a bronze medal at the Great American Beer Festival.
 
-Tiny Bomb still makes up nearly half of what the brewery produces. In mid-2025 Wiseacre bought Nashville's Bearded Iris, whose Homestyle IPA is now brewed in Memphis too.
+Tiny Bomb still makes up nearly half of what the brewery produces. In mid-2025 Wiseacre bought Nashville's Bearded Iris, whose Homestyle IPA is now brewed in Memphis too. In December 2026 the brothers and Bearded Iris launched a separate brand, [Dodd's Draught Stout](/breweries/wiseacre/dodds-draught-stout/), a 4.2% nitro Irish-style stout.
 
 There are two taprooms. The original on Broad Avenue is the neighborhood hangout. The downtown taproom on B.B. King Blvd opened in 2020, a short walk from FedExForum, and has a sculpture garden and pizza.
 

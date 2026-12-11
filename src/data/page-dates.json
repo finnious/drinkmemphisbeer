@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/about/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -53,7 +53,7 @@
  },
  "/breweries/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/breweries/beale-street-brewing/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -113,7 +113,7 @@
  },
  "/breweries/crosstown/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-03T20:30:16-06:00"
  },
  "/breweries/crosstown/dog-days/": {
   "published": "2026-11-26T00:25:49-06:00",
@@ -185,7 +185,7 @@
  },
  "/breweries/ghost-river/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-11-26T00:31:12-06:00"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/breweries/ghost-river/1887-ipa/": {
   "published": "2026-11-26T00:31:12-06:00",
@@ -553,7 +553,7 @@
  },
  "/breweries/wiseacre/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-11-27T14:32:01-06:00"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/breweries/wiseacre/adjective-animal/": {
   "published": "2026-11-26T00:25:49-06:00",
@@ -574,6 +574,10 @@
  "/breweries/wiseacre/bow-echo/": {
   "published": "2026-11-26T00:25:49-06:00",
   "modified": "2026-11-27T14:32:01-06:00"
+ },
+ "/breweries/wiseacre/dodds-draught-stout/": {
+  "published": "2026-12-11T02:30:51.081Z",
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/breweries/wiseacre/dunkel-puppy/": {
   "published": "2026-11-27T14:32:01-06:00",
@@ -641,7 +645,7 @@
  },
  "/festivals/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-03T20:30:16-06:00"
  },
  "/festivals/art-on-tap/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -653,7 +657,7 @@
  },
  "/festivals/memphis-brewfest/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-03T20:30:16-06:00"
  },
  "/for-breweries/": {
   "published": "2026-11-27T14:32:01-06:00",
@@ -661,23 +665,23 @@
  },
  "/guides/": {
   "published": "2026-11-26T00:02:55-06:00",
-  "modified": "2026-11-27T11:31:32-06:00"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/guides/beer-styles/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-11-27T14:32:01-06:00"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/guides/breweries-near-beale-street/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/guides/breweries-near-fedexforum/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/guides/downtown-brewery-crawl/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/guides/where-to-buy-memphis-beer/": {
   "published": "2026-11-26T10:37:09-06:00",
@@ -689,7 +693,7 @@
  },
  "/map/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/merch/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -697,11 +701,11 @@
  },
  "/missions/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/neighborhoods/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-11-26T20:31:37-06:00"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/neighborhoods/broad-avenue/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -725,7 +729,7 @@
  },
  "/neighborhoods/downtown/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-11-25T22:48:17-06:00"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/neighborhoods/edge-district/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -757,15 +761,19 @@
  },
  "/news/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/news/2026-11-26-weekly-roundup/": {
   "published": "2026-11-26T20:31:37-06:00",
   "modified": "2026-11-26T20:31:37-06:00"
  },
  "/news/2026-12-03-weekly-roundup/": {
-  "published": "2026-12-04T02:30:04.304Z",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "published": "2026-12-03T20:30:16-06:00",
+  "modified": "2026-12-03T20:30:16-06:00"
+ },
+ "/news/2026-12-10-weekly-roundup/": {
+  "published": "2026-12-11T02:30:51.081Z",
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/news/2026-memphis-beer-year-so-far/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -777,7 +785,7 @@
  },
  "/status/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-04T02:30:04.304Z"
+  "modified": "2026-12-11T02:30:51.081Z"
  },
  "/stories/": {
   "published": "2026-11-27T11:23:29-06:00",

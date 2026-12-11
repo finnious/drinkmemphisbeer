@@ -9,7 +9,6 @@ const ROUTE: [string, string, string][] = [
   ['ghost-river', 'South Main taproom', "Start where Memphis' modern brewing scene got its footing. Order Ghost River Gold, then a glass of water. You're pacing yourself."],
   ['memphis-filling-station', 'Downtown taproom', 'MFS Brewing, in an old filling station a few blocks east. The honey-orange Left Handed Screwdriver is the house signature.'],
   ['wiseacre', 'Downtown taproom', "Wiseacre's downtown room near FedExForum. A Tiny Bomb pilsner here is about as Memphis as it gets. Fine, we said it."],
-  ['ghost-river', 'Beale Street taproom', 'Ghost River again, this time on Beale. Step in for one, listen to whoever is playing on the street, and keep moving.'],
   ['flyway', 'Taproom', 'Into the Edge District. Flyway took over the old High Cotton space and still pours High Cotton recipes next to Bluewing.'],
   ['rock-n-dough', 'Edge District', 'Finish with pizza. Rock\'n Dough brews its own beer and you will want something to eat by now.'],
 ];
@@ -28,12 +27,12 @@ const jsonLd = {
   itemListElement: stops.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(p.url, 'https://www.drinkmemphisbeer.com').href, name: p.name })),
 };
 ---
-<Base pageType="Article" title="Downtown Memphis Brewery Crawl: Six Taprooms, One Walk" description={`A walkable Downtown Memphis brewery crawl: ${stops.length} taprooms from South Main to the Edge District, about ${(total * 1.3).toFixed(1)} miles on foot.`} jsonLd={jsonLd}>
+<Base pageType="Article" title="Downtown Memphis Brewery Crawl: Five Taprooms, One Walk" description={`A walkable Downtown Memphis brewery crawl: ${stops.length} taprooms from South Main to the Edge District, about ${(total * 1.3).toFixed(1)} miles on foot.`} jsonLd={jsonLd}>
   <div class="max-w-4xl mx-auto px-4 py-10">
     <nav class="label"><a href="/guides/">Guides</a> / Downtown brewery crawl</nav>
     <h1 class="text-6xl mt-2">The Downtown brewery crawl</h1>
     <div class="prose-dmb mt-4">
-      <p>Six taprooms, south to north, from South Main past FedExForum and Beale Street up into the Edge District. It's about {(total * 1.3).toFixed(1)} miles of walking in all, mostly flat, with a beer every half mile or so.</p>
+      <p>Five taprooms, south to north, from South Main past FedExForum and Beale Street up into the Edge District. It's about {(total * 1.3).toFixed(1)} miles of walking in all, mostly flat, with a beer every half mile or so.</p>
       <p>House rules: share flights, eat something by stop three, and drink a glass of water at every stop. It's Memphis water, so that's not a punishment.</p>
       <p>Check each brewery's hours before you go. Some downtown taprooms don't open until afternoon on weekdays.</p>
     </div>
