@@ -1,7 +1,7 @@
 ---
 name: Flyway Brewing (Memphis)
 status: open
-verified: May 2026
+verified: December 2026
 statusNote: Took over the former High Cotton Brewing space.
 neighborhood: edge-district
 locations:
@@ -15,8 +15,12 @@ sources:
     url: https://ilovememphisblog.com/downtownbreweries
   - title: Memphis Flyer — Memphis beer guide (May 2026)
     url: https://www.memphisflyer.com/?p=25166703
+  - title: Memphis Beer Blog — Sandy Claus is coming to town, Flyway Brewing brings back pecan-infused winter seasonal (Dec. 10, 2026)
+    url: https://memphisbeerblog.com/2026/12/10/flyway-brewing-sandy-claus-pecan-brown-ale/
 ---
 
 Flyway Brewing, based in Little Rock, bought the old [High Cotton](/breweries/high-cotton/) location at 598 Monroe Avenue. The taproom now mixes Flyway's own beers with High Cotton recipes, so the High Cotton name lives on.
 
 Flyway's Bluewing is a berry wheat ale.
+
+In winter it pours [High Cotton Sandy Claus](/breweries/flyway/high-cotton-sandy-claus/), a pecan nut brown ale.

@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/about/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -53,7 +53,7 @@
  },
  "/breweries/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/breweries/beale-street-brewing/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -161,7 +161,7 @@
  },
  "/breweries/flyway/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-11-27T13:58:49-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/breweries/flyway/bluewing/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -174,6 +174,10 @@
  "/breweries/flyway/high-cotton-mexican-lager/": {
   "published": "2026-11-25T23:59:21-06:00",
   "modified": "2026-11-25T23:59:21-06:00"
+ },
+ "/breweries/flyway/high-cotton-sandy-claus/": {
+  "published": "2026-12-18T02:29:56.170Z",
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/breweries/flyway/high-cotton-scottish-ale/": {
   "published": "2026-11-25T23:59:21-06:00",
@@ -553,7 +557,7 @@
  },
  "/breweries/wiseacre/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/breweries/wiseacre/adjective-animal/": {
   "published": "2026-11-26T00:25:49-06:00",
@@ -566,6 +570,10 @@
  "/breweries/wiseacre/ananda/": {
   "published": "2026-11-25T21:09:31-06:00",
   "modified": "2026-11-26T00:25:49-06:00"
+ },
+ "/breweries/wiseacre/astronaut-status/": {
+  "published": "2026-12-18T02:29:56.170Z",
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/breweries/wiseacre/beach-within-reach/": {
   "published": "2026-11-27T14:32:01-06:00",
@@ -669,19 +677,19 @@
  },
  "/guides/beer-styles/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/guides/breweries-near-beale-street/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/guides/breweries-near-fedexforum/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/guides/downtown-brewery-crawl/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/guides/where-to-buy-memphis-beer/": {
   "published": "2026-11-26T10:37:09-06:00",
@@ -693,7 +701,7 @@
  },
  "/map/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/merch/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -701,7 +709,7 @@
  },
  "/missions/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/neighborhoods/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -761,7 +769,7 @@
  },
  "/news/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/news/2026-11-26-weekly-roundup/": {
   "published": "2026-11-26T20:31:37-06:00",
@@ -775,6 +783,10 @@
   "published": "2026-12-10T20:31:16-06:00",
   "modified": "2026-12-10T20:31:16-06:00"
  },
+ "/news/2026-12-17-weekly-roundup/": {
+  "published": "2026-12-18T02:29:56.170Z",
+  "modified": "2026-12-18T02:29:56.170Z"
+ },
  "/news/2026-memphis-beer-year-so-far/": {
   "published": "2026-11-25T21:09:31-06:00",
   "modified": "2026-11-26T20:31:37-06:00"
@@ -785,7 +797,7 @@
  },
  "/status/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-10T20:31:16-06:00"
+  "modified": "2026-12-18T02:29:56.170Z"
  },
  "/stories/": {
   "published": "2026-11-27T11:23:29-06:00",
