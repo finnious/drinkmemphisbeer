@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-25T02:34:46.347Z"
+  "modified": "2026-12-24T20:35:05-06:00"
  },
  "/about/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -53,7 +53,7 @@
  },
  "/breweries/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-25T02:34:46.347Z"
+  "modified": "2026-12-24T20:35:05-06:00"
  },
  "/breweries/beale-street-brewing/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -557,7 +557,7 @@
  },
  "/breweries/wiseacre/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-25T02:34:46.347Z"
+  "modified": "2026-12-24T20:35:05-06:00"
  },
  "/breweries/wiseacre/adjective-animal/": {
   "published": "2026-11-26T00:25:49-06:00",
@@ -633,7 +633,7 @@
  },
  "/breweries/wiseacre/sky-dog/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-25T02:34:46.347Z"
+  "modified": "2026-12-24T20:35:05-06:00"
  },
  "/breweries/wiseacre/tiny-bomb/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -677,7 +677,7 @@
  },
  "/guides/beer-styles/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-25T02:34:46.347Z"
+  "modified": "2026-12-24T20:35:05-06:00"
  },
  "/guides/breweries-near-beale-street/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -709,7 +709,7 @@
  },
  "/missions/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-25T02:34:46.347Z"
+  "modified": "2026-12-24T20:35:05-06:00"
  },
  "/neighborhoods/": {
   "published": "2026-11-25T21:09:31-06:00",
@@ -769,7 +769,7 @@
  },
  "/news/": {
   "published": "2026-11-25T21:09:31-06:00",
-  "modified": "2026-12-25T02:34:46.347Z"
+  "modified": "2026-12-24T20:35:05-06:00"
  },
  "/news/2026-11-26-weekly-roundup/": {
   "published": "2026-11-26T20:31:37-06:00",
@@ -788,8 +788,8 @@
   "modified": "2026-12-17T20:30:07-06:00"
  },
  "/news/2026-12-24-weekly-roundup/": {
-  "published": "2026-12-25T02:34:46.347Z",
-  "modified": "2026-12-25T02:34:46.347Z"
+  "published": "2026-12-24T20:35:05-06:00",
+  "modified": "2026-12-24T20:35:05-06:00"
  },
  "/news/2026-memphis-beer-year-so-far/": {
   "published": "2026-11-25T21:09:31-06:00",
